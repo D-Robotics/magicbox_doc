@@ -19,7 +19,7 @@ sidebar_position: 2
 
 ## 开箱清单
 
-- RDK X5 Magicbox，内置 32GB TF 卡
+- RDK X5 Magicbox，内置 32GB Micro SD 卡
 - 数据线：
   - USB‑A 转 USB‑C 数据线 ×1
   - USB‑C 转 USB‑C 数据线 ×1
@@ -29,13 +29,13 @@ sidebar_position: 2
 :::warning 注意
 
 RDK X5 Magicbox 出厂已预置 RDK OS，可参考 [快速上手指导视频](#快速上手指导视频) 直接体验。  
-如有重新烧录需求，请按以下步骤拆卸 TF 卡，进行系统烧录。
+如有重新烧录需求，请按以下步骤拆卸 Micro SD 卡，进行系统烧录。
 
 :::
 
-1. 使用螺丝刀按逆时针方向拧下两颗挡板固定螺丝，打开 TF 卡挡板。
-2. 拆卸 TF 卡进行系统烧录，烧录步骤参考 [系统烧录](https://developer.d-robotics.cc/rdk_doc/Quick_start/install_os/rdk_x5)。
-3. 烧录完成后将 TF 卡重新插入 RDK X5 Magicbox 内部 TF 卡槽，安装挡板，拧紧两颗挡板固定螺丝。
+1. 使用螺丝刀按逆时针方向拧下两颗挡板固定螺丝，打开 Micro SD 卡挡板。
+2. 拆卸 Micro SD 卡进行系统烧录，烧录步骤参考 [系统烧录](https://developer.d-robotics.cc/rdk_doc/Quick_start/install_os/rdk_x5)。
+3. 烧录完成后将 Micro SD 卡重新插入 RDK X5 Magicbox 内部 Micro SD 卡槽，安装挡板，拧紧两颗挡板固定螺丝。
 
     ![系统烧录](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/sd_card_install_os.jpg)
 
@@ -46,7 +46,7 @@ RDK X5 Magicbox 出厂已预置 RDK OS，可参考 [快速上手指导视频](#�
 ## 快速上手指导视频
 
 <video controls width="100%" preload="metadata">
-  <source src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/magicbox.mp4" />
+  <source src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/magicbox.mp4" />
   您的浏览器不支持 video 标签。
 </video>
 
@@ -67,25 +67,25 @@ RDK X5 Magicbox 出厂已预置 RDK OS，可参考 [快速上手指导视频](#�
     请选择正确的以太网设备。
     :::
 
-    <!-- ![选择以太网](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png) -->
+    <!-- ![选择以太网](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png" 
       style={{ width: '100%', height: 'auto' }}
     />
 
 4. 找到 “网络 -> Internet 协议版本 4” 选项并双击打开。
 
-    <!-- ![选择Internet协议版本4](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png) -->
+    <!-- ![选择Internet协议版本4](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png" 
       style={{ width: '400px', height: 'auto' }}
     />
 
 5. 在下图位置填入对应的网络参数，点击确定。
 
-    <!-- ![配置网络参数](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings.png) -->
+    <!-- ![配置网络参数](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings.png" 
       style={{ width: '400px', height: 'auto' }}
     />
 
@@ -101,25 +101,25 @@ RDK X5 Magicbox 出厂已预置 RDK OS，可参考 [快速上手指导视频](#�
     请选择正确的以太网设备。
     :::
 
-    <!-- ![选择以太网](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png) -->
+    <!-- ![选择以太网](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Ethernet-Settings.png" 
       style={{ width: '100%', height: 'auto' }}
     />
 
 4. 找到 “网络 -> Internet 协议版本 4” 选项并双击打开。
 
-    <!-- ![选择Internet协议版本4](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png) -->
+    <!-- ![选择Internet协议版本4](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Internet-Protocol-Version.png" 
       style={{ width: '400px', height: 'auto' }}
     />
 
 5. 在下图位置填入对应的网络参数，点击确定。
 
-    <!-- ![配置网络参数](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings-ethernet.png) -->
+    <!-- ![配置网络参数](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings-ethernet.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings-ethernet.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Network-Parameter-Settings-ethernet.png" 
       style={{ width: '400px', height: 'auto' }}
     />
 
@@ -151,7 +151,7 @@ systemctl disable magicbox-start
     - 使用闪连配置网络时浏览器访问 http://192.168.128.10:8000 。
     - 使用有线网口配置网络时浏览器访问 http://192.168.127.10:8000 。    
 
-    ![双目深度估计](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimation.png)
+    ![双目深度估计](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimation.png)
 
 ### 手势交互
 
@@ -189,7 +189,7 @@ systemctl disable magicbox-start
         </tr>
         <tr>
           <td>Okay</td>
-          <td>OK手势</td>
+          <td>OK 手势</td>
           <td>灯光闪烁</td>
         </tr>
       </tbody>
@@ -200,7 +200,7 @@ systemctl disable magicbox-start
     - 使用有线网口配置网络时浏览器访问 http://192.168.127.10:8000 。
 
 
-      ![手势交互](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture.png)
+      ![手势交互](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture.png)
 
 ### 语音交互
 
@@ -221,7 +221,7 @@ systemctl disable magicbox-start
     - 接收到语音输入后，麦克风关闭，蓝灯依次增亮，扬声器等待播报大模型输出。
     - 语音播报完成后，麦克风开启，蓝灯常亮无变化，可以开始新一轮对话基础使用。
 
-      ![语音交互](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio-io.png)
+      ![语音交互](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio-io.png)
 
 ### 使用 RDK Studio 体验更多示例
 

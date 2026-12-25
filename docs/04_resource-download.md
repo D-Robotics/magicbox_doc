@@ -83,7 +83,7 @@ sidebar_position: 4
     </tr>
     <tr>
       <td><a href="https://rufus.ie/zh/">Rufus</a></td>
-      <td>用于将镜像文件写入到SD卡的软件工具，支持多种镜像格式。</td>
+      <td>用于将镜像文件写入到 SD 卡的软件工具，支持多种镜像格式。</td>
     </tr>
   </tbody>
   </table>

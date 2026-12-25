@@ -99,7 +99,7 @@ This feature integrates D-Robotics' gesture recognition algorithm to enable inte
 
 ## Functional Architecture Diagram
 
-![Functional Architecture Diagram](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Gesture-Architecture-Diagram.png)
+![Functional Architecture Diagram](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Gesture-Architecture-Diagram.png)
 
 ## Startup Steps
 
@@ -114,7 +114,7 @@ This feature integrates D-Robotics' gesture recognition algorithm to enable inte
 
 2. Access **[IP]**:8000 via a web browser to view the gesture interaction results.
 
-     ![Interaction Results](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/gesture_result.png)
+     ![Interaction Results](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/gesture_result.png)
 
 ## Reference Materials
 

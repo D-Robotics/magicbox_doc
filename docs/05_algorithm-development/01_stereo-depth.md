@@ -5,12 +5,12 @@ sidebar_position: 1
 # 双目深度估计
 
 
-地瓜双目深度估计算法输入为双目图像数据，输出为左视图对应的视差图和深度图。算法借鉴 IGEV 网络，采用了 GRU 架构，具有较好的数据泛化性和较高的推理效率。
+D-Robotics 双目深度估计算法输入为双目图像数据，输出为左视图对应的视差图和深度图。算法借鉴 IGEV 网络，采用了 GRU 架构，具有较好的数据泛化性和较高的推理效率。
 
 :::info 仓库地址
   - 双目深度估计：https://github.com/D-Robotics/hobot_stereonet/tree/magicbox-v1.0.0
   - 双目相机功能：https://github.com/D-Robotics/magicbox_mipi_cam
-  - WEB端渲染：https://github.com/D-Robotics/hobot_websocket
+  - WEB 端渲染：https://github.com/D-Robotics/hobot_websocket
 :::
 
 :::tip IP 地址说明
@@ -61,7 +61,7 @@ sidebar_position: 1
 
 
 ## 功能结构图
-    ![功能结构图](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimatio-Architecture-Diagram.png)
+    ![功能结构图](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimatio-Architecture-Diagram.png)
   
 ## 启动步骤
 
@@ -72,7 +72,7 @@ sidebar_position: 1
       i2cdetect -r -y 6
       ```
       <img 
-        src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/camera_test.png" 
+        src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/camera_test.png" 
         style={{ width: '100%', height: 'auto' }}
       />
       
@@ -84,7 +84,7 @@ sidebar_position: 1
       source app/ros_ws/install/setup.bash
       bash app/ros_ws/src/magicbox/hobot_stereonet/script/run_stereo.sh --mipi_rotation 0.0 --stereonet_version v2.4_int8 --camera_info_topic /image_combine_raw/right/camera_info
       ```
-      ![执行结果图片](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/camera_result.png)
+      ![执行结果图片](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/camera_result.png)
 
 ## 参考资料
 

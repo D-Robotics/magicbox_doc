@@ -41,7 +41,7 @@ root@ubuntu:/userdata/magicbox# tree -L 2
 ## 舵机控制
 
 ### 规格说明
-舵机型号为 PTK 7465 MG-D，具体参数请参考官方[技术规格说明](../docs/magicbox.md#舵机ptk-7465-mg-d)。 
+舵机型号为 PTK 7465 MG-D，具体参数请参考官方 [技术规格说明](../docs/magicbox.md#舵机ptk-7465-mg-d)。 
 
 ### PWM 说明
 - 舵机通过 PWM 信号控制，连接至 BOARD 管脚 32 和 33，管脚功能参见 [40PIN 管脚定义](https://developer.d-robotics.cc/rdk_doc/Basic_Application/01_40pin_user_sample/40pin_define#40pin_define)。  
@@ -56,7 +56,7 @@ python3 /userdata/magicbox/basic_function_demo/servo.py
 ```
 
 ### 结果展示
-![图片](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Steering-Gear.png)
+![图片](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Steering-Gear.png)
 
 ## 灯光控制
 
@@ -76,7 +76,7 @@ LED 灯型号为 WS2812B，支持 24-bit 全彩显示。
 python3 /userdata/magicbox/basic_function_demo/ws2812b.py
 ```
 ### 结果展示
-![图片](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/light.png)
+![图片](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/light.png)
 
 ## IMU 控制
 
@@ -98,7 +98,7 @@ python3 /userdata/magicbox/basic_function_demo/imu.py
 ### 结果展示
 
 <img 
-    src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/imu.png" 
+    src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/imu.png" 
     style={{ width: '100%', height: 'auto' }}
 />
 
@@ -108,7 +108,7 @@ python3 /userdata/magicbox/basic_function_demo/imu.py
 
 - 按钮逻辑通过 GPIO 实现，连接至 BCM 管脚 22、16 和 26，管脚具体信息见 [40PIN 管脚定义](https://developer.d-robotics.cc/rdk_doc/Basic_Application/01_40pin_user_sample/40pin_define#40pin_define)。
 
-        ![](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/button_PIN.png)
+        ![](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/button_PIN.png)
 
 - 按压按钮触发低电平，使用 `GPIO.FALLING` 检测按压事件。
 - GPIO 的使用细节及接口说明，请参阅 [GPIO 应用文档](https://developer.d-robotics.cc/rdk_doc/Basic_Application/01_40pin_user_sample/gpio)。
