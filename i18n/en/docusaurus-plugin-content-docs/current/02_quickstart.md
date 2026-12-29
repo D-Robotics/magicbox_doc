@@ -44,7 +44,7 @@ The RDK X5 Magicbox comes pre-installed with RDK OS by default. You can refer to
 ## Quick Start Guide Video
 
 <video controls width="100%" preload="metadata">
-  <source src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/magicbox-en.mp4" />
+  <source src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/magicbox-en.mp4" />
   Your browser does not support the video tag.
 </video>
 
@@ -65,27 +65,27 @@ The RDK X5 Magicbox comes pre-installed with RDK OS by default. You can refer to
     Please select the correct Ethernet adapter.
     :::
 
-    <!-- ![Select Ethernet](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png) -->
+    <!-- ![Select Ethernet](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png" 
       alt="Select the Ethernet adapter"
       style={{ width: '100%', height: 'auto' }}
     />
 
 4. Find and double-click **Internet Protocol Version 4 (TCP/IPv4)**.
 
-    <!-- ![Select Internet Protocol Version 4](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png) -->
+    <!-- ![Select Internet Protocol Version 4](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png" 
       alt="Select Internet Protocol Version 4 (TCP/IPv4)"
       style={{ width: '400px', height: 'auto' }}
     />
 
 5. Enter the corresponding network parameters as shown in the image below, then click **OK**.
 
-    <!-- ![Configure Network Parameters](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings.png) -->
+    <!-- ![Configure Network Parameters](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings.png" 
       alt="Configure network parameters"
       style={{ width: '400px', height: 'auto' }}
     />
@@ -102,27 +102,27 @@ The RDK X5 Magicbox comes pre-installed with RDK OS by default. You can refer to
     Please select the correct Ethernet adapter.
     :::
 
-    <!-- ![Select Ethernet](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png) -->
+    <!-- ![Select Ethernet](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Ethernet-Settings.png" 
       alt="Select the Ethernet adapter"
       style={{ width: '100%', height: 'auto' }}
     />
 
 4. Find and double-click **Internet Protocol Version 4 (TCP/IPv4)**.
 
-    <!-- ![Select Internet Protocol Version 4](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png) -->
+    <!-- ![Select Internet Protocol Version 4](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Internet-Protocol-Version.png" 
       alt="Select Internet Protocol Version 4 (TCP/IPv4)"
       style={{ width: '400px', height: 'auto' }}
     />
 
 5. Enter the corresponding network parameters as shown in the image below, then click **OK**.
 
-    <!-- ![Configure Network Parameters](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings-ethernet.png) -->
+    <!-- ![Configure Network Parameters](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings-ethernet.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings-ethernet.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Network-Parameter-Settings-ethernet.png" 
       alt="Configure network parameters for the Ethernet port"
       style={{ width: '400px', height: 'auto' }}
     />
@@ -159,7 +159,7 @@ The directions of the buttons described in this article, from left to right, are
 
     - When using the wired network port to configure the network, access http://192.168.127.10:8000 via a browser.
 
-    ![Stereo Depth Estimation](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimation.png)
+    ![Stereo Depth Estimation](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Depth-Estimation.png)
 
 ### Gesture Interaction
 
@@ -211,7 +211,7 @@ The directions of the buttons described in this article, from left to right, are
       - When using the wired network port to configure the network, access http://192.168.127.10:8000 via a browser.
 
   
-      ![Gesture Interaction](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture.png)
+      ![Gesture Interaction](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture.png)
 
 ### Voice Interaction
 
@@ -240,7 +240,7 @@ The directions of the buttons described in this article, from left to right, are
 
       - Once the voice broadcast is complete, the microphone turns on, and the blue light remains steady without changes, ready for the next round of conversation.
 
-      ![Voice Interaction](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio-io.png)
+      ![Voice Interaction](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio-io.png)
 
 
 ### Explore More Examples with RDK Studio

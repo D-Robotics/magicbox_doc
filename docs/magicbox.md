@@ -9,12 +9,12 @@ sidebar_position: 0
 D-Robotics RDK X5 Magicbox 是一款融合视觉、听觉与动觉的多模态智能平台。搭载高性能计算核心 RDK X5，集成双目相机、环形灯带、麦克风、扬声器与多功能可动摇臂，可实现 "看、听、说、动" 的自然交互体验。无论用于教学研究、创意开发，还是智能交互展示，RDK X5 Magicbox 都能帮助用户快速开启多模态人工智能的探索之旅。
 
 
-![整机图](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/product4.PNG)
+![整机图](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/product4.PNG)
 
  > **点击 ▶️ 开启 RDK X5 Magicbox 极致体验之旅！**
 
 <video controls width="100%" preload="metadata">
-  <source src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/intro-zh.mp4" type="video/mp4" />
+  <source src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/intro-zh.mp4" type="video/mp4" />
   您的浏览器不支持 video 标签。
 </video>
 
@@ -30,12 +30,12 @@ D-Robotics RDK X5 Magicbox 是一款融合视觉、听觉与动觉的多模态�
 :::
 
 ## 拓扑结构
-![物理结构图](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Physical-Structure-Diagram.png)
+![物理结构图](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Physical-Structure-Diagram.png)
 
 ## 接口、按键与指示灯说明
 
 <img 
-  src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Interface-Description.png" 
+  src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Interface-Description.png" 
   style={{ width: 'auto', height: 'auto', align:'center'}}
 />
 
@@ -94,9 +94,9 @@ D-Robotics RDK X5 Magicbox 是一款融合视觉、听觉与动觉的多模态�
               <br/>
               灯带面向用户时从左到右按键作用及指示灯状态：
               <ul>
-                <li>按键1：启动双目深度估计功能，灯光变为红色。</li>
-                <li>按键2：启动手势交互功能，灯光变为绿色。</li>
-                <li>按键3：启动语音交互功能，灯光变为蓝色。</li>
+                <li>按键 1：启动双目深度估计功能，灯光变为红色。</li>
+                <li>按键 2：启动手势交互功能，灯光变为绿色。</li>
+                <li>按键 3：启动语音交互功能，灯光变为蓝色。</li>
               </ul>
         </td>
       </tr>
@@ -130,11 +130,11 @@ D-Robotics RDK X5 Magicbox 是一款融合视觉、听觉与动觉的多模态�
           </tr>
           <tr>
             <td>BPU</td>
-            <td>1 x Bayes BPU，具有10TOPS (INT8) 算力</td>
+            <td>1 x Bayes BPU，具有 10TOPS (INT8) 算力</td>
           </tr>
           <tr>
             <td>GPU</td>
-            <td>1 x GPU，具有 32GFLOPS算力</td>
+            <td>1 x GPU，具有 32GFLOPS 算力</td>
           </tr>
           <tr>
             <td>内存</td>
@@ -145,8 +145,8 @@ D-Robotics RDK X5 Magicbox 是一款融合视觉、听觉与动觉的多模态�
           <td colspan="2">
             <ul>
               <li>板载 1 Gbit NAND 闪存</li>
-              <li>提供 microSD 卡插槽，支持 UHS-I 模式</li>
-              <li>预置 32GB TF卡</li>
+              <li>提供 Micro SD 卡插槽，支持 UHS-I 模式</li>
+              <li>预置 32GB Micro SD 卡</li>
             </ul>
           </td>
           </tr>
@@ -332,7 +332,7 @@ table ul {
     list-style-type: disc; /* 强制显示一级列表的实心圆点（默认就是，可显式声明） */
 }
 table li {
-    /* 移除li的默认额外缩进 */
+    /* 移除 li 的默认额外缩进 */
     margin: 0;
     padding: 0;
 }

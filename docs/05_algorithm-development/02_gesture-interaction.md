@@ -4,7 +4,7 @@ sidebar_position: 2
 
 # 手势交互
 
-  该功能结合了地瓜的手势识别算法，实现通过手势与 RDK X5 Magicbox 的交互。
+  该功能结合了 D-Robotics 的手势识别算法，实现通过手势与 RDK X5 Magicbox 的交互。
 
   :::info 仓库地址
   - 手势交互：https://github.com/D-Robotics/magicbox_gesture_interaction
@@ -12,7 +12,7 @@ sidebar_position: 2
   - 人体检测：https://github.com/D-Robotics/mono2d_body_detection
   - 人手关键点检测：https://github.com/D-Robotics/hand_lmk_detection
   - 手势识别：https://github.com/D-Robotics/hand_gesture_detection
-  - WEB端渲染：https://github.com/D-Robotics/hobot_websocket
+  - WEB 端渲染：https://github.com/D-Robotics/hobot_websocket
   - 模型推理库：https://github.com/D-Robotics/hobot_dnn/tree/magicbox-v1.0.0
   - 舵机控制库：https://github.com/D-Robotics/magicbox_servo_control
   - 灯光控制库：https://github.com/D-Robotics/magicbox_lighting_control
@@ -90,7 +90,7 @@ sidebar_position: 2
         </tr>
         <tr>
           <td>Okay</td>
-          <td>OK手势</td>
+          <td>OK 手势</td>
           <td>灯光闪烁</td>
         </tr>
       </tbody>
@@ -98,7 +98,7 @@ sidebar_position: 2
 
 ## 功能结构图
 
-![功能结构图](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture-Architecture-Diagram.png)  
+![功能结构图](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Gesture-Architecture-Diagram.png)  
 
 ## 启动步骤
 
@@ -113,7 +113,7 @@ sidebar_position: 2
   
 2. 通过网页访问 **[IP]**:8000 查看手势交互结果。
 
-     ![交互结果](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/gesture_result.png)
+     ![交互结果](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/gesture_result.png)
   
 ## 参考资料
 

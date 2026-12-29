@@ -29,7 +29,7 @@ Currently, only Chinese interaction is supported.
    - How to set: Use the script launch command `ros2 launch audio_io audio_io.launch.py continuous_wake_mode:=true`.
 
              <img 
-              src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/continuous_wake_mode.png" 
+              src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/continuous_wake_mode.png" 
               alt="continuous_wake_mode setting in audio_io.launch.py"
               style={{ width: '100%', height: 'auto' }}
              />
@@ -38,7 +38,7 @@ Currently, only Chinese interaction is supported.
    - How to set: Use the script launch command `ros2 launch audio_io audio_io.launch.py wait_for_llm:=false`.
 
           <img 
-            src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/wait_for_llm.png" 
+            src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/wait_for_llm.png" 
             alt="wait_for_llm setting in audio_io.launch.py"
             style={{ width: '100%', height: 'auto' }}
           />
@@ -54,7 +54,7 @@ Currently, only Chinese interaction is supported.
     - Configuration method: Use the script startup command `ros2 launch qwen_llm qwen_llm.launch.py wait_for_audio:=false`.
     
         <img 
-          src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/wait_for_audio.png" 
+          src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/wait_for_audio.png" 
           alt="wait_for_audio setting in qwen_llm.launch.py"
           style={{ width: '100%', height: 'auto' }}
         />
@@ -63,9 +63,9 @@ Currently, only Chinese interaction is supported.
 
 ## Functional Architecture Diagram
 
-      <!-- ![Functional Architecture Diagram](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Audio-Architecture-Diagram.png) -->
+      <!-- ![Functional Architecture Diagram](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/Audio-Architecture-Diagram.png) -->
       <img 
-        src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Audio-Architecture-Diagram.png" 
+        src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/en/Audio-Architecture-Diagram.png" 
         alt="Voice interaction functional architecture diagram"
         style={{ width: '100%', height: 'auto' }}
       />
@@ -82,9 +82,9 @@ Currently, only Chinese interaction is supported.
     ros2 launch audio_io audio_io.launch.py
     ```
 
-    <!-- ![Output Result](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio_io.png) -->
+    <!-- ![Output Result](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio_io.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio_io.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/audio_io.png" 
       alt="Audio stream processing output"
       style={{ width: '100%', height: 'auto' }}
     />
@@ -103,9 +103,9 @@ Currently, only Chinese interaction is supported.
     ros2 launch qwen_llm qwen_llm.launch.py 
     ``` 
 
-    <!-- ![Output Result](http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/qwen_llm.png) -->
+    <!-- ![Output Result](https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/qwen_llm.png) -->
     <img 
-      src="http://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/qwen_llm.png" 
+      src="https://rdk-doc.oss-cn-beijing.aliyuncs.com/doc/img/magicbox/zh/qwen_llm.png" 
       alt="Large language model startup output"
       style={{ width: '100%', height: 'auto' }}
     />
